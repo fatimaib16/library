@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOOK.I — A World of Literature</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__main">BOOK</span><span class="logo__dot">.</span><span class="logo__i">I</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#hero"       class="nav__link">Home</a></li>
+          <li><a href="#featured"   class="nav__link">Books</a></li>
+          <li><a href="#categories" class="nav__link">Categories</a></li>
+          <li><a href="#authors"    class="nav__link">Authors</a></li>
+          <li><a href="#about"      class="nav__link">About</a></li>
+          <li><a href="#contact"    class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#" class="btn btn--outline">Sign In</a>
+      <button class="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <span class="hero__label">Digital Library</span>
+          <h1 class="hero__title">A World of&nbsp;Literature at&nbsp;Your Fingertips</h1>
+          <p class="hero__sub">Discover thousands of timeless works — from the depths of Russian classics to the peaks of world literature. Read, explore, and fall in love with books again.</p>
+          <div class="hero__btns">
+            <a href="#featured" class="btn btn--primary">Browse Collection</a>
+            <a href="#authors"  class="btn btn--ghost">Explore Authors</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat"><strong>50K+</strong><span>Books</span></div>
+            <div class="hero__stat"><strong>2K+</strong><span>Authors</span></div>
+            <div class="hero__stat"><strong>100+</strong><span>Categories</span></div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="books-stack">
+            <!-- Open Library covers — надёжные публичные API -->
+            <div class="book-card-3d book-card-3d--1">
+              <img src="https://covers.openlibrary.org/b/id/8739161-L.jpg" alt="Eugene Onegin" />
+            </div>
+            <div class="book-card-3d book-card-3d--2">
+              <img src="https://covers.openlibrary.org/b/id/8091016-L.jpg" alt="War and Peace" />
+            </div>
+            <div class="book-card-3d book-card-3d--3">
+              <img src="https://covers.openlibrary.org/b/id/8739895-L.jpg" alt="Crime and Punishment" />
+            </div>
+            <div class="book-card-3d book-card-3d--4">
+              <img src="https://covers.openlibrary.org/b/id/12548581-L.jpg" alt="Master and Margarita" />
+            </div>
+          </div>
+          <div class="hero__glow"></div>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll down</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="section categories" id="categories">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__label">Browse by genre</span>
+          <h2 class="section__title">Explore Categories</h2>
+          <p class="section__sub">Find your next great read in any genre — from epic Russian novels to philosophical treatises.</p>
+        </div>
+        <div class="categories__grid">
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/ruslit/400/260" alt="Russian Classics" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Russian Classics</h3>
+              <span class="cat-card__count">320 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/poetry42/400/260" alt="Poetry" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Poetry</h3>
+              <span class="cat-card__count">180 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/novels77/400/260" alt="Novels" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Novels</h3>
+              <span class="cat-card__count">540 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/drama55/400/260" alt="Drama" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Drama</h3>
+              <span class="cat-card__count">95 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/history21/400/260" alt="History" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">History</h3>
+              <span class="cat-card__count">210 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/fantasy88/400/260" alt="Fantasy" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Fantasy</h3>
+              <span class="cat-card__count">430 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/biogr33/400/260" alt="Biography" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Biography</h3>
+              <span class="cat-card__count">160 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/science64/400/260" alt="Science" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Science</h3>
+              <span class="cat-card__count">290 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/philos19/400/260" alt="Philosophy" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">Philosophy</h3>
+              <span class="cat-card__count">145 books</span>
+            </div>
+          </article>
+
+          <article class="cat-card">
+            <div class="cat-card__img">
+              <img src="https://picsum.photos/seed/worldlit/400/260" alt="World Literature" />
+            </div>
+            <div class="cat-card__body">
+              <h3 class="cat-card__name">World Literature</h3>
+              <span class="cat-card__count">610 books</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED BOOKS ===== -->
+    <section class="section featured" id="featured">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__label">Our collection</span>
+          <h2 class="section__title">Featured Books</h2>
+          <p class="section__sub">A handpicked selection of the greatest works in Russian and world literature — timeless masterpieces waiting to be rediscovered.</p>
+        </div>
+
+        <div class="books__filter">
+          <button class="filter-btn filter-btn--active">All</button>
+          <button class="filter-btn">Russian Classics</button>
+          <button class="filter-btn">Poetry</button>
+          <button class="filter-btn">Novels</button>
+          <button class="filter-btn">World</button>
+        </div>
+
+        <div class="books__grid">
+
+          <!-- PUSHKIN -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8739161-L.jpg" alt="Eugene Onegin" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Poetry / Novel</span>
+              <h3 class="book-card__title">Eugene Onegin</h3>
+              <p class="book-card__author">Alexander Pushkin</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1833</span>
+              </div>
+              <p class="book-card__desc">Pushkin's masterpiece — a novel in verse following the life of a bored St. Petersburg dandy in early 19th-century Russia.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/10527843-L.jpg" alt="Ruslan and Ludmila" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Epic Poem</span>
+              <h3 class="book-card__title">Ruslan and Ludmila</h3>
+              <p class="book-card__author">Alexander Pushkin</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.5</span></div>
+                <span class="book-card__year">1820</span>
+              </div>
+              <p class="book-card__desc">A fairy-tale poem full of magic, adventure, and romance — one of Pushkin's earliest and most beloved works.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/9255191-L.jpg" alt="The Bronze Horseman" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Narrative Poem</span>
+              <h3 class="book-card__title">The Bronze Horseman</h3>
+              <p class="book-card__author">Alexander Pushkin</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1837</span>
+              </div>
+              <p class="book-card__desc">A powerful narrative poem about the 1824 flood in St. Petersburg and the eternal conflict between the individual and the state.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8226197-L.jpg" alt="The Captain's Daughter" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Historical Novel</span>
+              <h3 class="book-card__title">The Captain's Daughter</h3>
+              <p class="book-card__author">Alexander Pushkin</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.7</span></div>
+                <span class="book-card__year">1836</span>
+              </div>
+              <p class="book-card__desc">A gripping tale of honor, love, and rebellion set during the Pugachev Uprising — Pushkin's only completed novel.</p>
+            </div>
+          </article>
+
+          <!-- LERMONTOV -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8739895-L.jpg" alt="A Hero of Our Time" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Psychological Novel</span>
+              <h3 class="book-card__title">A Hero of Our Time</h3>
+              <p class="book-card__author">Mikhail Lermontov</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.8</span></div>
+                <span class="book-card__year">1840</span>
+              </div>
+              <p class="book-card__desc">Russia's first psychological novel — a portrait of a brilliant, cynical young officer in the Caucasus.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/10527844-L.jpg" alt="Mtsyri" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Romantic Poem</span>
+              <h3 class="book-card__title">Mtsyri</h3>
+              <p class="book-card__author">Mikhail Lermontov</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.6</span></div>
+                <span class="book-card__year">1840</span>
+              </div>
+              <p class="book-card__desc">A passionate poem about freedom and longing for one's homeland, told through the last confession of a young monk.</p>
+            </div>
+          </article>
+
+          <!-- GOGOL -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8091647-L.jpg" alt="Dead Souls" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Satirical Novel</span>
+              <h3 class="book-card__title">Dead Souls</h3>
+              <p class="book-card__author">Nikolai Gogol</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1842</span>
+              </div>
+              <p class="book-card__desc">A biting satire of Russian bureaucracy and serfdom, following the mysterious Chichikov as he buys "dead souls."</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8234466-L.jpg" alt="Taras Bulba" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Historical Novel</span>
+              <h3 class="book-card__title">Taras Bulba</h3>
+              <p class="book-card__author">Nikolai Gogol</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.5</span></div>
+                <span class="book-card__year">1842</span>
+              </div>
+              <p class="book-card__desc">An epic tale of Cossack life, loyalty, and sacrifice set against 15th-century Ukrainian steppe wars.</p>
+            </div>
+          </article>
+
+          <!-- TOLSTOY -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8091016-L.jpg" alt="War and Peace" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Epic Novel</span>
+              <h3 class="book-card__title">War and Peace</h3>
+              <p class="book-card__author">Leo Tolstoy</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1869</span>
+              </div>
+              <p class="book-card__desc">An unparalleled epic tracing five aristocratic families through Napoleon's invasion of Russia.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8739905-L.jpg" alt="Anna Karenina" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Realist Novel</span>
+              <h3 class="book-card__title">Anna Karenina</h3>
+              <p class="book-card__author">Leo Tolstoy</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1878</span>
+              </div>
+              <p class="book-card__desc">A timeless story of passion, betrayal, and societal hypocrisy — often called the greatest novel ever written.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/10793879-L.jpg" alt="Childhood" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Autobiographical Novel</span>
+              <h3 class="book-card__title">Childhood</h3>
+              <p class="book-card__author">Leo Tolstoy</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.4</span></div>
+                <span class="book-card__year">1852</span>
+              </div>
+              <p class="book-card__desc">Tolstoy's debut — a tender, lyrical account of a young boy's memories and the passage from innocence to awareness.</p>
+            </div>
+          </article>
+
+          <!-- DOSTOEVSKY -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8739895-L.jpg" alt="Crime and Punishment" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Psychological Novel</span>
+              <h3 class="book-card__title">Crime and Punishment</h3>
+              <p class="book-card__author">Fyodor Dostoevsky</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1866</span>
+              </div>
+              <p class="book-card__desc">A shattering descent into the mind of a student who murders a pawnbroker — and the psychological torment that follows.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8476168-L.jpg" alt="The Idiot" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Philosophical Novel</span>
+              <h3 class="book-card__title">The Idiot</h3>
+              <p class="book-card__author">Fyodor Dostoevsky</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1869</span>
+              </div>
+              <p class="book-card__desc">A portrait of a perfectly good man in an imperfect world — Prince Myshkin's tragic encounter with Russian society.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8739898-L.jpg" alt="The Brothers Karamazov" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Philosophical Novel</span>
+              <h3 class="book-card__title">The Brothers Karamazov</h3>
+              <p class="book-card__author">Fyodor Dostoevsky</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1880</span>
+              </div>
+              <p class="book-card__desc">Dostoevsky's final and greatest novel — a passionate inquiry into faith, doubt, free will, and the nature of God.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/12548576-L.jpg" alt="Demons" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Political Novel</span>
+              <h3 class="book-card__title">Demons (The Possessed)</h3>
+              <p class="book-card__author">Fyodor Dostoevsky</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.8</span></div>
+                <span class="book-card__year">1872</span>
+              </div>
+              <p class="book-card__desc">A dark prophecy of political radicalism — a chilling portrait of revolutionaries driven by nihilism and chaos.</p>
+            </div>
+          </article>
+
+          <!-- TURGENEV -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8091652-L.jpg" alt="Fathers and Sons" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Social Novel</span>
+              <h3 class="book-card__title">Fathers and Sons</h3>
+              <p class="book-card__author">Ivan Turgenev</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.6</span></div>
+                <span class="book-card__year">1862</span>
+              </div>
+              <p class="book-card__desc">A masterful portrait of generational conflict through the nihilist Bazarov — the defining novel of its era.</p>
+            </div>
+          </article>
+
+          <!-- CHEKHOV -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/9305548-L.jpg" alt="The Cherry Orchard" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Drama</span>
+              <h3 class="book-card__title">The Cherry Orchard</h3>
+              <p class="book-card__author">Anton Chekhov</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1904</span>
+              </div>
+              <p class="book-card__desc">Chekhov's final play — a gentle elegy for a passing way of life, filled with melancholy, humor, and humanity.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/10793874-L.jpg" alt="Ward No. 6" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Short Novel</span>
+              <h3 class="book-card__title">Ward No. 6</h3>
+              <p class="book-card__author">Anton Chekhov</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.7</span></div>
+                <span class="book-card__year">1892</span>
+              </div>
+              <p class="book-card__desc">A haunting story of a provincial psychiatrist who gradually becomes indistinguishable from his patients.</p>
+            </div>
+          </article>
+
+          <!-- BULGAKOV -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/12548581-L.jpg" alt="The Master and Margarita" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Satirical Novel</span>
+              <h3 class="book-card__title">The Master and Margarita</h3>
+              <p class="book-card__author">Mikhail Bulgakov</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1967</span>
+              </div>
+              <p class="book-card__desc">A satirical masterpiece in which the Devil visits Soviet Moscow, chaos ensues, and a love story transcends time and death.</p>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/9256253-L.jpg" alt="Heart of a Dog" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Satirical Novella</span>
+              <h3 class="book-card__title">Heart of a Dog</h3>
+              <p class="book-card__author">Mikhail Bulgakov</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.8</span></div>
+                <span class="book-card__year">1925</span>
+              </div>
+              <p class="book-card__desc">A stray dog is transformed into a Soviet citizen through a grotesque surgical experiment — biting Soviet satire.</p>
+            </div>
+          </article>
+
+          <!-- SOLZHENITSYN -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8226201-L.jpg" alt="One Day in the Life" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Historical Novel</span>
+              <h3 class="book-card__title">One Day in the Life of Ivan Denisovich</h3>
+              <p class="book-card__author">Alexander Solzhenitsyn</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1962</span>
+              </div>
+              <p class="book-card__desc">A devastating account of a single day in a Soviet labor camp — a monument to human endurance.</p>
+            </div>
+          </article>
+
+          <!-- GRIBOEDOV -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/10793883-L.jpg" alt="Woe from Wit" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Comedy Play</span>
+              <h3 class="book-card__title">Woe from Wit</h3>
+              <p class="book-card__author">Alexander Griboyedov</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.6</span></div>
+                <span class="book-card__year">1825</span>
+              </div>
+              <p class="book-card__desc">A sharp satirical comedy exposing the hypocrisy of Moscow high society — filled with immortal aphorisms.</p>
+            </div>
+          </article>
+
+          <!-- BLOK -->
+          <article class="book-card">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/10527845-L.jpg" alt="The Twelve" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Revolutionary Poem</span>
+              <h3 class="book-card__title">The Twelve</h3>
+              <p class="book-card__author">Alexander Blok</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★☆</span><span>4.5</span></div>
+                <span class="book-card__year">1918</span>
+              </div>
+              <p class="book-card__desc">A visionary poem set during the Bolshevik Revolution — twelve Red Guards march through a blizzard led by Christ.</p>
+            </div>
+          </article>
+
+          <!-- WORLD LITERATURE -->
+          <article class="book-card book-card--world">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8739855-L.jpg" alt="Hamlet" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Tragedy</span>
+              <h3 class="book-card__title">Hamlet</h3>
+              <p class="book-card__author">William Shakespeare</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1603</span>
+              </div>
+              <p class="book-card__desc">To be, or not to be — the eternal question at the heart of Shakespeare's most profound tragedy.</p>
+            </div>
+          </article>
+
+          <article class="book-card book-card--world">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8739856-L.jpg" alt="Romeo and Juliet" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Tragedy</span>
+              <h3 class="book-card__title">Romeo and Juliet</h3>
+              <p class="book-card__author">William Shakespeare</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1597</span>
+              </div>
+              <p class="book-card__desc">The most famous love story ever told — two star-crossed lovers from feuding families in Verona.</p>
+            </div>
+          </article>
+
+          <article class="book-card book-card--world">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8091660-L.jpg" alt="Don Quixote" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Novel</span>
+              <h3 class="book-card__title">Don Quixote</h3>
+              <p class="book-card__author">Miguel de Cervantes</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>4.9</span></div>
+                <span class="book-card__year">1605</span>
+              </div>
+              <p class="book-card__desc">The world's first modern novel — adventures of a mad, idealistic knight across the plains of Spain.</p>
+            </div>
+          </article>
+
+          <article class="book-card book-card--world">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8091013-L.jpg" alt="The Divine Comedy" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Epic Poem</span>
+              <h3 class="book-card__title">The Divine Comedy</h3>
+              <p class="book-card__author">Dante Alighieri</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1320</span>
+              </div>
+              <p class="book-card__desc">Dante's monumental journey through Hell, Purgatory, and Paradise — one of the greatest works in world literature.</p>
+            </div>
+          </article>
+
+          <article class="book-card book-card--world">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8091020-L.jpg" alt="Les Misérables" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Epic Novel</span>
+              <h3 class="book-card__title">Les Misérables</h3>
+              <p class="book-card__author">Victor Hugo</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">1862</span>
+              </div>
+              <p class="book-card__desc">A sweeping epic of justice, redemption, and revolution in 19th-century France — Victor Hugo's supreme achievement.</p>
+            </div>
+          </article>
+
+          <article class="book-card book-card--world">
+            <div class="book-card__cover">
+              <img src="https://covers.openlibrary.org/b/id/8091015-L.jpg" alt="The Odyssey" />
+              <div class="book-card__overlay"><a href="#" class="btn btn--primary btn--sm">Read More</a></div>
+            </div>
+            <div class="book-card__body">
+              <span class="book-card__genre">Epic Poem</span>
+              <h3 class="book-card__title">The Odyssey</h3>
+              <p class="book-card__author">Homer</p>
+              <div class="book-card__meta">
+                <div class="book-card__rating"><span class="stars">★★★★★</span><span>5.0</span></div>
+                <span class="book-card__year">800 BC</span>
+              </div>
+              <p class="book-card__desc">The oldest adventure story in Western literature — Odysseus's decade-long voyage home from the Trojan War.</p>
+            </div>
+          </article>
+
+        </div>
+        <div class="books__more">
+          <a href="#" class="btn btn--outline-dark">View All Books <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== AUTHORS ===== -->
+    <section class="section authors" id="authors">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__label">The great minds</span>
+          <h2 class="section__title">Featured Authors</h2>
+          <p class="section__sub">Discover the literary giants whose words have shaped Russian and world culture for centuries.</p>
+        </div>
+        <div class="authors__grid">
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#C0392B">
+              <span>AP</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Alexander Pushkin</h3>
+              <span class="author-card__years">1799 – 1837</span>
+              <p class="author-card__bio">Often called the father of Russian literature, Pushkin transformed the Russian language and literary tradition with verse, prose, and drama — creating works beloved to this day.</p>
+              <span class="author-card__works">15 works</span>
+            </div>
+          </article>
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#8E44AD">
+              <span>FD</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Fyodor Dostoevsky</h3>
+              <span class="author-card__years">1821 – 1881</span>
+              <p class="author-card__bio">Master of the psychological novel, Dostoevsky explored the depths of the human soul — suffering, redemption, faith, and the nature of evil — with unparalleled intensity.</p>
+              <span class="author-card__works">12 works</span>
+            </div>
+          </article>
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#27AE60">
+              <span>LT</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Leo Tolstoy</h3>
+              <span class="author-card__years">1828 – 1910</span>
+              <p class="author-card__bio">One of history's greatest novelists, Tolstoy combined epic scope with intimate psychological insight — War and Peace and Anna Karenina are cornerstones of world literature.</p>
+              <span class="author-card__works">18 works</span>
+            </div>
+          </article>
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#2980B9">
+              <span>NG</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Nikolai Gogol</h3>
+              <span class="author-card__years">1809 – 1852</span>
+              <p class="author-card__bio">The brilliant satirist who exposed the absurdity and corruption of Russian bureaucracy with grotesque humor and dark poetic vision in Dead Souls and The Inspector General.</p>
+              <span class="author-card__works">10 works</span>
+            </div>
+          </article>
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#E67E22">
+              <span>ML</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Mikhail Lermontov</h3>
+              <span class="author-card__years">1814 – 1841</span>
+              <p class="author-card__bio">A Romantic genius who died at 26 yet left an indelible mark — his brooding poetry and A Hero of Our Time defined Russian Romanticism and the superfluous man archetype.</p>
+              <span class="author-card__works">8 works</span>
+            </div>
+          </article>
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#16A085">
+              <span>AC</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Anton Chekhov</h3>
+              <span class="author-card__years">1860 – 1904</span>
+              <p class="author-card__bio">The master of the short story and modern drama — Chekhov's subtle, compassionate writing revolutionized both forms and influenced nearly every writer who followed.</p>
+              <span class="author-card__works">20 works</span>
+            </div>
+          </article>
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#D35400">
+              <span>MB</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Mikhail Bulgakov</h3>
+              <span class="author-card__years">1891 – 1940</span>
+              <p class="author-card__bio">The fearless satirist of Soviet life — Bulgakov created The Master and Margarita, a novel that survived censorship to become one of the most beloved books of the 20th century.</p>
+              <span class="author-card__works">7 works</span>
+            </div>
+          </article>
+
+          <article class="author-card">
+            <div class="author-card__photo author-initials" style="--clr:#1A5276">
+              <span>IT</span>
+            </div>
+            <div class="author-card__body">
+              <h3 class="author-card__name">Ivan Turgenev</h3>
+              <span class="author-card__years">1818 – 1883</span>
+              <p class="author-card__bio">The first Russian novelist to achieve wide international acclaim — Turgenev's elegant, melancholic prose captured a generation torn between tradition and modernity.</p>
+              <span class="author-card__works">9 works</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats">
+      <div class="container stats__inner">
+        <div class="stat-item">
+          <strong class="stat-item__num">50,000+</strong>
+          <span class="stat-item__label">Books</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-item__num">10,000+</strong>
+          <span class="stat-item__label">Readers</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-item__num">2,000+</strong>
+          <span class="stat-item__label">Authors</span>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-item__num">100+</strong>
+          <span class="stat-item__label">Categories</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__inner">
+          <div class="about__left">
+            <span class="section__label">Who we are</span>
+            <h2 class="section__title">About BOOK.I</h2>
+            <p class="about__text">BOOK.I is a modern digital library dedicated to preserving and sharing the greatest works of Russian and world literature. Founded with a passion for the written word, we believe that access to timeless literature should be free, beautiful, and effortless.</p>
+            <p class="about__text">Our curated collection spans centuries — from ancient epics to 20th-century masterpieces — all presented in a clean, reader-friendly environment designed to make you fall in love with books again.</p>
+            <a href="#" class="btn btn--primary">Learn More</a>
+          </div>
+          <div class="about__right">
+            <div class="about__features">
+              <div class="about__feature">
+                <div class="about__feature-icon">📚</div>
+                <div class="about__feature-text">
+                  <h4>Vast Collection</h4>
+                  <p>Over 50,000 works spanning every genre, era, and tradition — with a special focus on Russian literary heritage.</p>
+                </div>
+              </div>
+              <div class="about__feature">
+                <div class="about__feature-icon">🔍</div>
+                <div class="about__feature-text">
+                  <h4>Smart Search</h4>
+                  <p>Find any book, author, or theme in seconds with our intuitive, powerful search and filtering system.</p>
+                </div>
+              </div>
+              <div class="about__feature">
+                <div class="about__feature-icon">🏛️</div>
+                <div class="about__feature-text">
+                  <h4>Classical Literature</h4>
+                  <p>The most comprehensive Russian classics library online — from Pushkin to Solzhenitsyn, all in one place.</p>
+                </div>
+              </div>
+              <div class="about__feature">
+                <div class="about__feature-icon">🆓</div>
+                <div class="about__feature-text">
+                  <h4>Free Access</h4>
+                  <p>Thousands of public domain works available completely free — because great literature belongs to everyone.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section__head">
+          <span class="section__label">Reader voices</span>
+          <h2 class="section__title">What Our Readers Say</h2>
+        </div>
+        <div class="testimonials__grid">
+
+          <article class="testi-card">
+            <div class="testi-card__quote">"</div>
+            <p class="testi-card__text">BOOK.I rekindled my love for Russian literature. Finding Dostoevsky and Bulgakov side by side in such a beautiful interface felt like discovering a treasure chest. I visit every single day.</p>
+            <div class="testi-card__author">
+              <div class="testi-avatar" style="--clr:#C0392B">MK</div>
+              <div>
+                <strong>Maria Koroleva</strong>
+                <span>Moscow, Russia</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="testi-card__quote">"</div>
+            <p class="testi-card__text">As a literature professor, I recommend BOOK.I to all my students. The collection is extraordinary, the design is elegant, and the accessibility of classical works for free is genuinely remarkable.</p>
+            <div class="testi-card__author">
+              <div class="testi-avatar" style="--clr:#2980B9">JH</div>
+              <div>
+                <strong>James Harrison</strong>
+                <span>Oxford, UK</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="testi-card__quote">"</div>
+            <p class="testi-card__text">I grew up with Russian literature but lost touch with it living abroad. BOOK.I brought me back — reading War and Peace on this platform felt like coming home. Absolutely wonderful.</p>
+            <div class="testi-card__author">
+              <div class="testi-avatar" style="--clr:#8E44AD">EP</div>
+              <div>
+                <strong>Elena Petrova</strong>
+                <span>Berlin, Germany</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="testi-card__quote">"</div>
+            <p class="testi-card__text">The best online library I've ever used. BOOK.I combines a phenomenal catalog with a reading experience that truly respects the gravity of the works. Crime and Punishment has never felt so immersive.</p>
+            <div class="testi-card__author">
+              <div class="testi-avatar" style="--clr:#27AE60">AV</div>
+              <div>
+                <strong>Artem Volkov</strong>
+                <span>Saint Petersburg, Russia</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__inner">
+          <div class="contact__info">
+            <span class="section__label">Get in touch</span>
+            <h2 class="section__title">Contact Us</h2>
+            <p class="contact__sub">Have a question, suggestion, or just want to talk about books? We'd love to hear from you. Our team of passionate readers is always happy to connect.</p>
+            <div class="contact__details">
+              <div class="contact__detail">
+                <span class="contact__detail-icon">📍</span>
+                <div>
+                  <strong>Address</strong>
+                  <p>Literary Quarter, 12 Pushkin Street, Moscow</p>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <span class="contact__detail-icon">📧</span>
+                <div>
+                  <strong>Email</strong>
+                  <p>hello@book-i.com</p>
+                </div>
+              </div>
+              <div class="contact__detail">
+                <span class="contact__detail-icon">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <p>+7 (495) 000-0000</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact__form-wrap">
+            <form class="contact__form" action="#" method="post">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="What's on your mind?" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="logo logo--white">
+          <span class="logo__main">BOOK</span><span class="logo__dot">.</span><span class="logo__i">I</span>
+        </a>
+        <p class="footer__tagline">A world of literature at your fingertips. Read, explore, and discover the timeless power of the written word.</p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="Instagram">◎</a>
+          <a href="#" class="social-link" aria-label="Telegram">✈</a>
+          <a href="#" class="social-link" aria-label="VKontakte">V</a>
+        </div>
+      </div>
+      <div class="footer__nav">
+        <h4 class="footer__nav-title">Navigation</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#featured">Books</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#authors">Authors</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__nav">
+        <h4 class="footer__nav-title">Categories</h4>
+        <ul>
+          <li><a href="#">Russian Classics</a></li>
+          <li><a href="#">Poetry</a></li>
+          <li><a href="#">Drama</a></li>
+          <li><a href="#">Philosophy</a></li>
+          <li><a href="#">World Literature</a></li>
+          <li><a href="#">Biography</a></li>
+        </ul>
+      </div>
+      <div class="footer__nav">
+        <h4 class="footer__nav-title">Contact</h4>
+        <ul>
+          <li>hello@book-i.com</li>
+          <li>+7 (495) 000-0000</li>
+          <li>Moscow, Russia</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>© 2025 BOOK.I — All rights reserved. Built with love for literature.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
